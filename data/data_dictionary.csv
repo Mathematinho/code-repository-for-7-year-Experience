@@ -1,0 +1,25 @@
+variable_name,variable_label,type,units_or_values,description
+patient_id,Patient ID,integer,,Unique de-identified patient identifier
+age,Age at diagnosis,numeric,years,Patient age at time of MRI
+sex,Sex,factor,"M, F",Patient biological sex
+laterality,Laterality,factor,"Left, Right, Bilateral",Side of renal mass
+mass_size_cm,Mass size,numeric,cm,Largest diameter of renal mass on MRI
+t1_signal,T1 signal intensity,factor,"Hypointense, Isointense, Hyperintense",T1-weighted signal relative to renal cortex
+t2_signal,T2 signal intensity,factor,"Hypointense, Isointense, Hyperintense",T2-weighted signal relative to renal cortex
+enhancement_pattern,Enhancement pattern,factor,"Homogeneous, Heterogeneous, Peripheral, None",Pattern of contrast enhancement
+arterial_phase_enhancement,Arterial phase enhancement,logical,"TRUE, FALSE",Presence of arterial phase enhancement
+corticomedullary_enhancement,Corticomedullary enhancement,logical,"TRUE, FALSE",Enhancement in corticomedullary phase
+signal_dropout_opp,Signal dropout on opposed-phase,logical,"TRUE, FALSE",Signal dropout on opposed-phase imaging (lipid content)
+pseudocapsule,Pseudocapsule present,logical,"TRUE, FALSE",Presence of low-signal pseudocapsule
+ccLS_score,ccLS score,integer,1 to 5,MRI Clear Cell Likelihood Score (1=very unlikely ccRCC; 5=very likely ccRCC)
+ccLS_category,ccLS category,factor,"Low (1-2), Intermediate (3), High (4-5)",Grouped ccLS categories
+management,Clinical management,factor,"Active surveillance, Biopsy, Surgery, Ablation",Initial management approach
+pathology_available,Pathology available,logical,"TRUE, FALSE",Whether histopathological diagnosis is available
+pathology_result,Pathology result,factor,"ccRCC, pRCC, chRCC, AML, Oncocytoma, Other benign, Other malignant",Histopathological diagnosis
+is_ccRCC,Clear cell RCC confirmed,logical,"TRUE, FALSE",Whether final diagnosis was clear cell renal cell carcinoma
+is_malignant,Malignant lesion,logical,"TRUE, FALSE",Whether final diagnosis was malignant
+follow_up_months,Follow-up duration,numeric,months,Duration of clinical follow-up from index MRI
+progression_event,Progression event,logical,"TRUE, FALSE",Whether lesion showed progression during follow-up
+radiologist_id,Radiologist ID,factor,,De-identified radiologist identifier (for inter-reader analysis)
+mri_field_strength,MRI field strength,factor,"1.5T, 3T",MRI scanner field strength
+mri_with_contrast,MRI with contrast,logical,"TRUE, FALSE",Whether gadolinium contrast was administered
