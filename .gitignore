@@ -1,0 +1,16 @@
+# Generated output (do not commit)
+output/figures/
+output/tables/
+
+# R session artefacts
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# Data files — NOT committed (patient privacy)
+data/ccLS_dataset.csv
+
+# OS artefacts
+.DS_Store
+Thumbs.db
